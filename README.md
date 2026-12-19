@@ -21,16 +21,17 @@
 <br>
   <br>
 <br>
+  <div align="center">
 beam ／ cosmo ⠀
-
+<div align="center">
   transgender individual .
-
+<div align="center">
   𓂃 　　 ask 4 prns   　　ꕮ 
-  
+  <div align="center">
   sharing cosmo fullfic 
-  
+  <div align="center">
   mirror/hypersharing sprout yume + vee yumekin
-
+<div align="center">
   𓏵 PLEASE BEWARE : i have severe moodswings , iwvec/dniup if i am in a bad mood .
 
 </p>
@@ -44,10 +45,10 @@ beam ／ cosmo ⠀
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Courier%2BPrime&letterSpacing=&duration=4983&pause=1000&color=7F53F7&background=FFFFFF00&width=435&lines=%22++Hmm...+maybe+I+could+improve+some.++%22" alt="Typing SVG" /></a>
       <br>
 <br>
-
+<div align="center">
    number 1 cosmo , sprout , vee fan and shipper !
     
-
+<div align="center">
 number 1 startime sprout x holly berry sprout shipper !
     
   <br>
