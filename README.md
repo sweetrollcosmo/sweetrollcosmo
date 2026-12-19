@@ -19,7 +19,6 @@
 <br>
 <br>
 <br>
-  <br>
   <div align="center">
 beam ／ cosmo ⠀
     <br>
