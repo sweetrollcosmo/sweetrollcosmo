@@ -21,7 +21,7 @@
 <br>
   <br>
 <br>
-beam   ／  ⠀cosmo ⠀
+beam ／ cosmo ⠀
 
   transgender individual .
 
