@@ -23,6 +23,8 @@
 <br>
 beam   ／  ⠀cosmo ⠀
 
+  transgender individual .
+
   𓂃 　　 ask 4 prns   　　ꕮ 
   
   sharing cosmo fullfic 
