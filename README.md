@@ -29,6 +29,8 @@ beam   ／  ⠀cosmo ⠀
   
   mirror/hypersharing sprout yume + vee yumekin
 
+  𓏵 PLEASE BEWARE : i have severe moodswings , iwvec/dniup if i am in a bad mood .
+
 </p>
 <br>
  <div align="center">
